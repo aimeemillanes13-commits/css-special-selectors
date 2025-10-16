@@ -1,3 +1,7 @@
+ul {
+    list-style-type:none;
+}
+
 li:hover {
     background-color: aquamarine;
     font-size: 30px;
@@ -11,4 +15,23 @@ li {
 li:active {
     background-color: lightcoral;
     font-style: italic;
+}
+
+li::before {
+    content:"✔️";
+}
+
+li:hover::after {
+    content: "Pick me!! Pick me!!";
+    background-color: lightseagreen;
+    margin-left: 5px;
+}
+
+li:active::before {
+    content: ✅;
+}
+
+li:active::after {
+    content: "Yay!! 😁";
+    background-color: lightpink;
 }
