@@ -1,0 +1,14 @@
+li:hover {
+    background-color: aquamarine;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+li {
+    background-color: aliceblue;
+}
+
+li:active {
+    background-color: lightcoral;
+    font-style: italic;
+}
